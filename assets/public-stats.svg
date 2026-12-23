@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" role="img" aria-label="Public GitHub statistics">
+  <rect x="1" y="1" width="958" height="192" rx="16" fill="#100b20" stroke="#7954bc" stroke-width="2"/>
+  <path d="M26 20h62m-62 0v16 M934 20h-62m62 0v16" stroke="#bd8aff" stroke-width="2" fill="none"/>
+  <g font-family="system-ui, Arial, sans-serif">
+<text x="32" y="44" font-size="21" fill="#c99bff" font-weight="700" text-anchor="start">PUBLIC SYSTEM TELEMETRY</text>
+<rect x="32" y="61" width="270" height="84" rx="10" fill="#1b1231" stroke="#433063"/>
+<text x="48" y="86" font-size="15" fill="#b6a6d3" font-weight="400" text-anchor="start">Public repositories</text>
+<text x="48" y="128" font-size="36" fill="#f0dcff" font-weight="700" text-anchor="start">2</text>
+<rect x="345" y="61" width="270" height="84" rx="10" fill="#1b1231" stroke="#433063"/>
+<text x="361" y="86" font-size="15" fill="#b6a6d3" font-weight="400" text-anchor="start">Stars on owned repos</text>
+<text x="361" y="128" font-size="36" fill="#f0dcff" font-weight="700" text-anchor="start">0</text>
+<rect x="658" y="61" width="270" height="84" rx="10" fill="#1b1231" stroke="#433063"/>
+<text x="674" y="86" font-size="15" fill="#b6a6d3" font-weight="400" text-anchor="start">Followers</text>
+<text x="674" y="128" font-size="36" fill="#f0dcff" font-weight="700" text-anchor="start">1</text>
+<text x="32" y="174" font-size="15" fill="#bcacd8" font-weight="400" text-anchor="start">Updated 2026-12-23 16:53 UTC · GitHub REST API · public only</text>
+</g></svg>

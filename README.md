@@ -1,95 +1,62 @@
-# Praveen Raj 👋
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="The System Monarch — original violet anime illustration of a coder at a futuristic workstation. Ideas, systems, impact.">
+</p>
 
-AI Evaluator | LLM Trainer | Data Quality Enthusiast
+<h1 align="center">Praveen Raj</h1>
+<p align="center">
+  <strong>AI &amp; data quality • Automation • Software engineering in progress</strong>
+</p>
+<p align="center">
+  <a href="https://praveenraj-ai-portfolio.netlify.app">Portfolio</a> ·
+  <a href="https://github.com/Praveenraj-ai?tab=repositories">Public repositories</a> ·
+  <a href="https://github.com/Praveenraj-ai">GitHub activity</a>
+</p>
 
-MCA graduate with professional experience at Amazon, developing expertise in AI evaluation, LLM response quality, data quality assessment, and human feedback workflows.
+<p align="center">
+  <img src="assets/system-signal.svg" width="100%" alt="System Monarch — learn, build, verify, evolve.">
+</p>
 
-I enjoy analysing AI-generated responses, identifying factual errors, evaluating quality, and applying structured evaluation criteria.
+> Every problem has a pattern.\
+> Every system can be built.\
+> Every level is an opportunity to evolve.
 
-## 🧠 AI & Technical Skills
+## ◈ System profile
 
-- AI Response Evaluation
-- LLM Quality Assessment
-- Prompt Evaluation
-- Factual Accuracy Analysis
-- Data Quality Assessment
-- Human Feedback Workflows
-- NLP Fundamentals
-- RLHF Concepts
+I'm Praveen, an MCA graduate and former ML data operations and quality professional at Amazon, where I worked from 2021 to 2026. I'm developing my software engineering skills by building practical systems, investigating failures, and using AI-assisted development with a quality-first mindset.
 
-## 💻 Programming & Data Skills
+- **Experience:** ML data operations, quality assessment, SOP-driven workflows and defect identification.
+- **Building toward:** dependable AI-assisted automation and reusable engineering tools.
+- **Learning:** Python, SQL, backend fundamentals, testing, debugging and open-source collaboration.
+- **Approach:** understand the problem, implement carefully, verify with evidence, and iterate.
 
-- Python – Foundational knowledge
-- SQL – Basic querying
-- Data Analysis – Developing skills
-- Pandas – Currently learning
-- Problem Solving – Conceptual understanding
-- Code Debugging – With guidance
+## ◈ Technology inventory
 
-## 📚 Currently Learning
+| Working with | Currently learning |
+| :-- | :-- |
+| React · TypeScript · Vite | Python · SQL |
+| Tailwind CSS · Supabase | Backend architecture · Security |
+| Git · GitHub · AI-assisted development | Automated testing · Open-source contribution |
 
-- Python for Data Analysis
-- SQL Joins and Advanced Queries
-- Natural Language Processing
-- Machine Learning Fundamentals
-- LLM Evaluation Frameworks
-- Data Visualization
+## ◈ Public system telemetry
 
-🌐 Portfolio: "Visit My Website" (https://praveenraj-ai-portfolio.netlify.app)
+<p align="center">
+  <a href="https://github.com/Praveenraj-ai">
+    <img src="assets/public-stats.svg" width="100%" alt="Public GitHub repositories, stars and followers. The card shows when metrics were refreshed.">
+  </a>
+</p>
 
-📂 Projects: "Explore My AI Evaluation Projects" (https://github.com/Praveenraj-ai/ai-evaluation-portfolio)
+<p align="center">
+  <a href="https://github.com/Praveenraj-ai">
+    <img src="assets/public-activity.svg" width="100%" alt="Recent public GitHub events, grouped by UTC day. These are events, not GitHub contribution counts.">
+  </a>
+</p>
 
-💼 GitHub: "Praveenraj-ai" (https://github.com/Praveenraj-ai)
+<sub>Public API snapshots refresh daily after the workflow is enabled. Recent events can lag or be capped. See my <a href="https://github.com/Praveenraj-ai">GitHub profile</a> for the official contribution calendar.</sub>
 
----
+## ◈ Public projects
 
-🎯 Areas of Focus
-
-- LLM Response Evaluation
-- AI Output Quality Assessment
-- Hallucination Detection
-- Human Feedback and Preference Ranking
-- Data Quality Assessment
-- Evaluation Rubrics and Scoring
-
-🛠️ Skills & Learning
-
-Current focus:
-
-- Large Language Models (LLMs)
-- Natural Language Processing (NLP)
-- Reinforcement Learning from Human Feedback (RLHF)
-- Python for Data Analysis and NLP
-- AI Training and Evaluation Methodologies
-
-🚀 Featured Projects
-
-Project| Description
-AI Response Evaluation| Comparing and scoring AI-generated responses
-Product Data Quality| Identifying inaccurate and inconsistent product data
-Hallucination Detection| Checking AI claims against reference information
-
-"View all project files and workbooks →" (https://github.com/Praveenraj-ai/ai-evaluation-portfolio)
-
-These are self-directed practice projects using fictional or exercise-based scenarios.
-
-🎓 Education
-
-- MCA – Hindustan College of Arts and Science
-- BCA – Bharathiar University Arts and Science College
-
-💼 Professional Background
-
-Amazon | Corporate Experience
-
-Experience in structured operations, quality-focused processes, and performance-driven work environments.
-
-## 📬 Connect With Me
-
-- 🌐 **Portfolio:** [Visit My Website](https://praveenraj-ai-portfolio.netlify.app)
-- 💻 **GitHub:** [Praveenraj-ai](https://github.com/Praveenraj-ai)
-- 📧 **Email:** [mail2praveenrj1235@gmail.com](mailto:mail2praveenrj1235@gmail.com)
+Explore my [public repositories](https://github.com/Praveenraj-ai?tab=repositories) and [portfolio](https://praveenraj-ai-portfolio.netlify.app). I'm building my public engineering portfolio progressively; project details will be added when they're ready to share.
 
 ---
 
-Interested in opportunities in AI evaluation, LLM training, and data quality.
+<p align="center"><strong>LEARN · BUILD · VERIFY · EVOLVE</strong></p>

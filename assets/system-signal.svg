@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="68" viewBox="0 0 960 68" role="img" aria-label="Learn, build, verify, evolve">
+  <defs><linearGradient id="line"><stop stop-color="#21143b"/><stop offset=".5" stop-color="#bc81ff"/><stop offset="1" stop-color="#21143b"/></linearGradient></defs>
+  <rect x="1" y="1" width="958" height="66" rx="12" fill="#0c0919" stroke="#6646a0"/>
+  <path d="M15 34H240 M720 34H945" stroke="url(#line)" stroke-width="2"/>
+  <circle cx="32" cy="34" r="4" fill="#c69aff"><animate attributeName="opacity" values=".65;1;.65" dur="4s" repeatCount="3"/></circle>
+  <circle cx="928" cy="34" r="4" fill="#c69aff"><animate attributeName="opacity" values="1;.65;1" dur="4s" repeatCount="3"/></circle>
+  <text x="480" y="40" text-anchor="middle" fill="#e9d9ff" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="3">LEARN · BUILD · VERIFY · EVOLVE</text>
+</svg>
